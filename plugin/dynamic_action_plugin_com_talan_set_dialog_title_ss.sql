@@ -33,7 +33,7 @@ prompt APPLICATION 218 - Set Dialog Title Plug-in
 -- Application Export:
 --   Application:     218
 --   Name:            Set Dialog Title Plug-in
---   Date and Time:   09:32 Friday August 22, 2025
+--   Date and Time:   09:34 Thursday August 28, 2025
 --   Exported By:     ANTON.NIELSEN@TALAN.COM
 --   Flashback:       0
 --   Export Type:     Component Export
@@ -94,6 +94,10 @@ wwv_flow_imp_shared.create_plugin(
 '        end if;',
 '    end if;',
 '',
+'    if l_result.javascript_function is null then',
+'        l_result.javascript_function := ''function () { null; }'';',
+'    end if;',
+'    ',
 '    return l_result;',
 'exception',
 '    when others then apex_debug.message(''Unexpected error in SET_DIALOG_TITLE_SS: %s'', sqlerrm);',
