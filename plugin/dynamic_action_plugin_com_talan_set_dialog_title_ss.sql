@@ -33,7 +33,7 @@ prompt APPLICATION 218 - Set Dialog Title Plug-in
 -- Application Export:
 --   Application:     218
 --   Name:            Set Dialog Title Plug-in
---   Date and Time:   09:37 Thursday August 28, 2025
+--   Date and Time:   09:40 Thursday August 28, 2025
 --   Exported By:     ANTON.NIELSEN@TALAN.COM
 --   Flashback:       0
 --   Export Type:     Component Export
